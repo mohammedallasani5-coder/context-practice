@@ -1,0 +1,26 @@
+
+.IconButton:hover{
+background-color: #c5c5c5b5 !important;
+transition:all 0.2s ease !important;
+}
+
+.IconButton{
+background-color: #c5c5c5 !important;
+box-shadow: 0px 7px 7px rgba(0, 0, 0, 0.4);
+}
+
+
+.todoCard{
+transition:all 0.2s ease !important;
+}
+
+.todoCard:hover{
+padding-bottom: 20px;
+padding-top: 20px;
+box-shadow: 0px 7px 7px rgba(0, 0, 0, 0.4);
+}
+
+.IconButtons:hover{
+background-color: #17f84bb5 !important;
+transition:all 0.2s ease !important;
+}
